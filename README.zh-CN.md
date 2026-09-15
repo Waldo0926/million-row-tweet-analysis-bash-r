@@ -1,3 +1,6 @@
+[![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90-2563eb?style=for-the-badge)](#)
+[![技术](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF-Bash_%C2%B7_Python_%C2%B7_R-7c3aed?style=for-the-badge)](#)
+[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-16a34a?style=for-the-badge)](LICENSE)
 # 百万级推文 Bash + R 流式分析
 
 [English](README.md)
