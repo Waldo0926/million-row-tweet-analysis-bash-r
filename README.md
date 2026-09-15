@@ -1,5 +1,10 @@
 # Million-Row Tweet Analysis with Bash & R
 
+[![Type](https://img.shields.io/badge/Type-Data_Analysis-2563eb?style=for-the-badge)](#)
+[![Tech](https://img.shields.io/badge/Tech-Bash_%C2%B7_Python_%C2%B7_R-7c3aed?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](LICENSE)
+
+
 [简体中文](README.zh-CN.md)
 
 A streaming data-analysis project for a **1.47 million-row Sentiment140-style tweet dataset**, combining Unix/Bash pipelines, a CSV-safe Python streaming boundary, and base R for time-series aggregation and visualisation.
