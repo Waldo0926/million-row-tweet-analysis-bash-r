@@ -1,0 +1,10 @@
+metric,value
+rows,1471793
+unique_users,626684
+first_record_timestamp,Mon Apr 06 22:19:49 PDT 2009
+last_record_timestamp,Tue Jun 16 08:40:50 PDT 2009
+minimum_timestamp,2009-04-06 22:19:49
+maximum_timestamp,2009-06-25 10:28:31
+australia_mentions_excluding_handles,1286
+australia_peak_date,2009-06-06
+australia_peak_count,97
