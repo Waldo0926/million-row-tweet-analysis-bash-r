@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 
-[简体中文](README.zh-CN.md)
+**English** · [中文](README.zh-CN.md)
 
 A streaming data-analysis project for a **1.47 million-row Sentiment140-style tweet dataset**, combining Unix/Bash pipelines, a CSV-safe Python streaming boundary, and base R for time-series aggregation and visualisation.
 
