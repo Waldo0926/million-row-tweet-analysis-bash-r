@@ -15,10 +15,10 @@ STOPWORDS="$HERE/../config/stopwords.txt"
 python3 "$HERE/stream_csv.py" "$DATA" --field text --sentiment "$SENTIMENT" \
   | tr '[:upper:]' '[:lower:]' \
   | tr -cs '[:alpha:]' '\n' \
-  | grep -vwF -f "$STOPWORDS" \
-  | grep -Ev '^(amp|quot|lt|gt|com)$' \
+  | { grep -vwF -f "$STOPWORDS" || true; } \
+  | { grep -Ev '^(amp|quot|lt|gt|com)$' || true; } \
   | awk 'length($0) >= 3' \
   | LC_ALL=C sort \
   | uniq -c \
   | sort -nr \
-  | head -n "$TOP_N"
+  | awk -v n="$TOP_N" 'NR <= n'

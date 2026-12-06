@@ -17,13 +17,12 @@ def main() -> None:
 
     escaped = re.escape(args.term)
     mention = re.compile(rf"(?i)(?<!\w){escaped}(?!\w)")
-    handle = re.compile(rf"(?i)@[A-Za-z0-9_]*{escaped}[A-Za-z0-9_]*")
+    handle = re.compile(r"@[A-Za-z0-9_]+")
 
     for row in iter_rows(args.data):
         text = row[5]
-        if not mention.search(text):
-            continue
-        if not args.include_handles and handle.search(text):
+        searchable = text if args.include_handles else handle.sub(" ", text)
+        if not mention.search(searchable):
             continue
         print(row[2])
 
